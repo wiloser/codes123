@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "name": "react-go",
+  "frontend": "react",
+  "backend": "gin",
+  "documentation_version": 2,
+  "runtime_mode": "system",
+  "runtime_embedded": false,
+  "runtime_target": "",
+  "runtime_bundle_id": "",
+  "template_commit": "9f06145b074d0003851ec2847d0df3591f259c2a",
+  "template_worktree_dirty": false
+}
